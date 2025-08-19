@@ -8,10 +8,18 @@
 </head>
 <body>
     <main class="cartoes" id="cartoes">
-        <article class="cartao">
+        <article class="cartao" id="cartao1">
             <img src="https://curitibacult.com.br/wp-content/uploads/2020/02/buraco-do-padre-ponta-grossa-1024x768.jpg" alt="Uma imagem dentro do ponto turístico Buraco do Padre em Ponta Grossa.">
             <div class="texto">
                 <h3>Buraco do Padre</h3>
+                <p> Um excelente ponto turístico.</p>
+                <button>Saiba mais</button>
+            </div>
+        </article>
+        <article class="cartao desativa" id="cartao2">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9CwD-tIvEBLzlSbjWc7SrkipfLH5cfvBiOw&s" alt="Uma imagem dentro do ponto turístico Cristo Redentor.">
+            <div class="texto">
+                <h3>Cristo Redentor</h3>
                 <p> Um excelente ponto turístico.</p>
                 <button>Saiba mais</button>
             </div>
@@ -20,9 +28,12 @@
     <button class="alternar" onclick="esconder()">Alternar</button>
     <script>
         function esconder(){
-            var elemento = document.getElementById("cartoes");
-            elemento.classList.toggle("desativa")
+            let elemento = document.getElementById("cartao1");
+            elemento.classList.toggle("desativa");
+            let elemento1 = document.getElementById("cartao2");
+            elemento1.classList.toggle("desativa");
         }
+    
     </script>
 </body>
 </html>
